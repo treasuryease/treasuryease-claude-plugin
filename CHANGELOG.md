@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0
+
+- New: `tools/anonymise_statement.py`, a script you run on your own computer to anonymise MT940 and camt.053 statements before you share them with Claude.
+- The bank fee review recognises anonymised statements and does not present their balances as real.
+
 ## 0.2.3
 
 - Icon and banner files adjusted for the Claude directory. No changes to the checks.

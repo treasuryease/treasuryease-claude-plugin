@@ -1,7 +1,7 @@
 {
   "name": "treasuryease",
   "displayName": "TreasuryEase",
-  "version": "0.2.3",
+  "version": "0.3.0",
   "description": "Review bank fees, signatories, payment files, FX rates and KYC packs with checks built for corporate treasury teams.",
   "author": {
     "name": "TreasuryEase",

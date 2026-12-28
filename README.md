@@ -48,6 +48,34 @@ Then use your own data:
 
 *Illustration of the result for the included demo statement, after confirming the SWIFT fee and excluding the consulting invoice.*
 
+## Anonymise your statements first
+
+Do not want to share a real statement with an AI tool? Hide the sensitive parts on your own computer first. The script needs only Python 3.8 or later, makes no network connection and does not change your files. The code is one file, so your IT team can review it.
+
+1. [Download `anonymise_statement.py`](https://github.com/treasuryease/treasuryease-claude-plugin/releases/latest/download/anonymise_statement.py) and put it in the same folder as your statements.
+2. Open a terminal in that folder, not Claude, and give the script all the statements together:
+   ```
+   python3 anonymise_statement.py january.sta february.sta march.xml
+   ```
+   On Windows, type `py` instead of `python3`.
+3. Open the files in the new `anonymised` folder and read them.
+4. Share only those files with Claude. Keep the file that starts with `PRIVATE_key`. It links the codes to your real data.
+
+| In your statement | In the anonymised file |
+|---|---|
+| Account number and bank | `ACCOUNT01`, `BANK01` |
+| Payments, names, references and details | `OTHER TRANSACTION` and a code |
+| Common bank fee texts | Kept, so the fee review works |
+| Unknown words in a fee text | `HIDDENAA`, `HIDDENAB` |
+| Balances | Start at zero |
+| Dates, currencies, transaction amounts and codes | Kept |
+
+Know the limits:
+
+- Amounts and dates are real, so someone who knows your company may still recognise it. Your company policy decides whether you may share the file.
+- A fee with an unusual name can be hidden. Find it in the private key and run the script again with `--keep "THE FEE TEXT"`.
+- It covers MT940 and camt.053 only, not mandates, payment files or KYC documents.
+
 ## Your data
 
 - **No tracking.** The plugin has no account, no telemetry and no TreasuryEase server. TreasuryEase does not receive your files.

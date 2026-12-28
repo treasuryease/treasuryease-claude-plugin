@@ -8,7 +8,7 @@ description: >
   sign on which account", "find leavers still on bank mandates" or needs a
   bank mandate clean up.
 metadata:
-  version: "0.2.3"
+  version: "0.3.0"
   author: "TreasuryEase"
 ---
 

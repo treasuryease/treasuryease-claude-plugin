@@ -9,7 +9,7 @@ description: >
   month on month", "are we overcharged by the bank" or needs a bank fee
   analysis for a tender.
 metadata:
-  version: "0.2.3"
+  version: "0.3.0"
   author: "TreasuryEase"
 ---
 
@@ -43,6 +43,15 @@ Start with statements. Do not ask for camt.086 unless the user mentions it.
    Never confirm a line without the user.
 5. **Add the price, if available.** With a fee schedule, compare booked amounts with agreed prices. With volumes (ERP, TMS, bank portal), compute expected fee = price x volume. See `references/statement-fees.md`.
 6. **Report** in this order: net fees by account and currency per month; largest fee types; findings with amounts; what is still in Review; draft questions for the bank.
+
+## Anonymised statements
+
+The user may have run `tools/anonymise_statement.py` first. Accounts then look like `ACCOUNT01`, and texts like `OTHER TRANSACTION` or `HIDDENAA`.
+
+- Fees, dates and transaction amounts are real. Balances start at zero, so never present them as real balances.
+- Lines shown as `OTHER TRANSACTION` may include a bank fee with an unusual name. Say so, and tell the user to look up the code (for example `S001T0004`) in their own private key and to run the script again with `--keep`.
+- Never ask for, search for or open a file that starts with `PRIVATE_key`.
+- If a user wants to anonymise a statement, tell them to run the script themselves in their own terminal, before sharing the file. Do not read the original.
 
 ## No statements at hand
 

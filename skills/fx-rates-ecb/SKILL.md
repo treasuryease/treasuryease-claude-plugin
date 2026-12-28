@@ -7,7 +7,7 @@ description: >
   for month end", "EUR/USD rate on a date", "FX rates for revaluation" or
   historical exchange rates from the ECB.
 metadata:
-  version: "0.2.3"
+  version: "0.3.0"
   author: "TreasuryEase"
 ---
 
