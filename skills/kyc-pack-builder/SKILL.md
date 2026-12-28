@@ -7,7 +7,7 @@ description: >
   refresh or bank onboarding documents, asks about the SWIFT KYC Registry or
   has to reply to a KYC questionnaire.
 metadata:
-  version: "0.2.1"
+  version: "0.2.2"
   author: "TreasuryEase"
 ---
 

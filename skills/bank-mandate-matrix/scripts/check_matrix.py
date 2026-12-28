@@ -62,7 +62,7 @@ def read_rows(path):
         try:
             import openpyxl
         except ImportError:
-            sys.exit("Reading Excel needs openpyxl (pip install openpyxl). Or save the list as CSV UTF-8.")
+            sys.exit("Reading Excel needs the Python package openpyxl. Or save the list as CSV UTF-8.")
         ws = openpyxl.load_workbook(path, data_only=True).active
         it = ws.iter_rows(values_only=True)
         head = [norm(h) for h in next(it)]

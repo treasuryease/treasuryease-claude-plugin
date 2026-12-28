@@ -1,7 +1,7 @@
 {
   "name": "treasuryease",
   "displayName": "TreasuryEase",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Review bank fees, signatories, payment files, FX rates and KYC packs with checks built for corporate treasury teams.",
   "author": {
     "name": "TreasuryEase",
@@ -11,6 +11,7 @@
   "homepage": "https://treasuryease.com",
   "repository": "https://github.com/treasuryease/treasuryease-claude-plugin",
   "icon": "./assets/icon.png",
+  "documentationUrl": "https://treasuryease.com/tools/claude-treasury-plugin/",
   "supportUrl": "https://treasuryease.com/contact/",
   "privacyPolicyUrl": "https://treasuryease.com/privacy-policy/",
   "termsOfServiceUrl": "https://treasuryease.com/terms-and-conditions/",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+- Product page and download link added. No changes to the checks.
+
 ## 0.2.1
 
 - Payment files: Claude no longer prepares a corrected copy, even when asked. Errors are fixed in the ERP or TMS.

@@ -7,7 +7,7 @@ description: >
   bank reject my payment file", "check my SEPA file before sending", "verify
   IBANs in a payment run" or find duplicate payments in a file.
 metadata:
-  version: "0.2.1"
+  version: "0.2.2"
   author: "TreasuryEase"
 ---
 

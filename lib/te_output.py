@@ -7,6 +7,6 @@ def report_path(path):
     if path.lower().endswith(".xlsx") and importlib.util.find_spec("openpyxl") is None:
         csv_path = os.path.splitext(path)[0] + ".csv"
         print(f"Note: openpyxl is not installed, so the report is written as {csv_path}. "
-              "For the full Excel report run: pip install openpyxl")
+              "The full Excel report needs the Python package openpyxl.")
         return csv_path
     return path

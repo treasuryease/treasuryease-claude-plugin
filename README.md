@@ -16,6 +16,10 @@ In Claude Code:
 /plugin install treasuryease --marketplace treasuryease/treasuryease-claude-plugin
 ```
 
+In the Claude app: [download the plugin file](https://github.com/treasuryease/treasuryease-claude-plugin/releases/latest/download/treasuryease.plugin) and add it under Plugins.
+
+More about the plugin: [treasuryease.com/tools/claude-treasury-plugin](https://treasuryease.com/tools/claude-treasury-plugin/)
+
 ## What you can do
 
 | Skill | What you get | What you provide |
@@ -54,7 +58,7 @@ Then use your own data:
 ## Requirements
 
 - Python 3.9 or later.
-- `openpyxl` for Excel files: `pip install openpyxl`. Without it, reports are written as CSV.
+- The Python package `openpyxl` for Excel files. Without it, reports are written as CSV.
 - Internet access to the ECB Data Portal, only for FX rates.
 
 ## Good to know
