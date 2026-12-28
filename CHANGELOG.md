@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.3
+
+- Icon and banner files adjusted for the Claude directory. No changes to the checks.
+
 ## 0.2.2
 
 - Product page and download link added. No changes to the checks.

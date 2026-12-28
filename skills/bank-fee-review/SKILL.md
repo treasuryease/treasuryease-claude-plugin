@@ -9,7 +9,7 @@ description: >
   month on month", "are we overcharged by the bank" or needs a bank fee
   analysis for a tender.
 metadata:
-  version: "0.2.2"
+  version: "0.2.3"
   author: "TreasuryEase"
 ---
 

@@ -1,4 +1,4 @@
-![TreasuryEase: practical treasury checks in Claude](./assets/banner.png)
+![TreasuryEase: practical treasury checks in Claude](./assets/banner.jpg)
 
 # TreasuryEase for Claude
 
