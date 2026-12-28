@@ -1,0 +1,9 @@
+Entity,Bank,Account,Currency,Signatory,Email,Role,SigningRule,Limit,ValidFrom,ValidTo,Status
+Demo Trading Ltd,Bank A,DEMO-ACC-001,EUR,Ana Example,ana.example@demo.example,CFO,Joint A+B,1000000,2025-01-01,,Active
+Demo Trading Ltd,Bank A,DEMO-ACC-001,EUR,Ben Sample,ben.sample@demo.example,Treasurer,Joint A+B,500000,2025-01-01,,Active
+Demo Trading Ltd,Bank A,DEMO-ACC-002,USD,Ana Example,ana.example@demo.example,CFO,Joint A+B,1000000,2025-01-01,,Active
+Demo Trading Ltd,Bank A,DEMO-ACC-002,USD,Cleo Formér,cleo.former@demo.example,Controller,Joint A+B,250000,2024-01-01,,Active
+Demo Services SRL,Bank B,DEMO-ACC-003,RON,Dan Solo,dan.solo@demo.example,Director,Sole,,2024-06-01,,Active
+Demo Services SRL,Bank B,DEMO-ACC-004,EUR,Ana Example,ana.example@demo.example,CFO,Any two,1000000,2023-01-01,2025-12-31,Active
+Demo Services SRL,Bank B,DEMO-ACC-004,EUR,Ben Sample,ben.sample@demo.example,Treasurer,Any two,500000,2025-01-01,,Active
+Demo Services SRL,Bank B,DEMO-ACC-004,EUR,Eva Past,eva.past@demo.example,Accountant,Any two,50000,2022-01-01,,Revoked

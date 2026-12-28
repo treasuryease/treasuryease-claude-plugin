@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fictitious demo file by TreasuryEase. Contains deliberate errors. Do not upload to a bank. -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.09">
+  <CstmrCdtTrfInitn>
+    <GrpHdr><MsgId>DEMO-MSG-001</MsgId><CreDtTm>2030-01-14T09:00:00</CreDtTm><NbOfTxs>4</NbOfTxs><CtrlSum>3900.50</CtrlSum><InitgPty><Nm>Demo Trading Ltd</Nm></InitgPty></GrpHdr>
+    <PmtInf>
+      <PmtInfId>DEMO-PMT-001</PmtInfId><PmtMtd>TRF</PmtMtd>
+      <PmtTpInf><SvcLvl><Cd>SEPA</Cd></SvcLvl></PmtTpInf>
+      <ReqdExctnDt><Dt>2030-01-15</Dt></ReqdExctnDt>
+      <Dbtr><Nm>Demo Trading Ltd</Nm></Dbtr>
+      <DbtrAcct><Id><IBAN>GB29NWBK60161331926819</IBAN></Id></DbtrAcct>
+      <DbtrAgt><FinInstnId><BICFI>NWBKGB2L</BICFI></FinInstnId></DbtrAgt>
+      <CdtTrfTxInf>
+        <PmtId><EndToEndId>INV-1001</EndToEndId></PmtId>
+        <Amt><InstdAmt Ccy="EUR">1250.00</InstdAmt></Amt>
+        <Cdtr><Nm>Demo Supplier GmbH</Nm></Cdtr>
+        <CdtrAcct><Id><IBAN>DE89370400440532013000</IBAN></Id></CdtrAcct>
+        <RmtInf><Ustrd>Invoice 1001</Ustrd></RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId><EndToEndId>INV-1002</EndToEndId></PmtId>
+        <Amt><InstdAmt Ccy="EUR">980.50</InstdAmt></Amt>
+        <Cdtr><Nm>Demo Logistics SAS</Nm></Cdtr>
+        <CdtrAcct><Id><IBAN>FR1420041010050500013M02606</IBAN></Id></CdtrAcct>
+        <RmtInf><Ustrd>Invoice 1002</Ustrd></RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId><EndToEndId>INV-1003</EndToEndId></PmtId>
+        <Amt><InstdAmt Ccy="EUR">410.00</InstdAmt></Amt>
+        <Cdtr><Nm>Demo Office BV</Nm></Cdtr>
+        <CdtrAcct><Id><IBAN>NL91ABNA0417164301</IBAN></Id></CdtrAcct>
+        <RmtInf><Ustrd>Invoice 1003</Ustrd></RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId><EndToEndId>INV-1004</EndToEndId></PmtId>
+        <Amt><InstdAmt Ccy="EUR">1250.00</InstdAmt></Amt>
+        <Cdtr><Nm>Demo Supplier GmbH</Nm></Cdtr>
+        <CdtrAcct><Id><IBAN>DE89370400440532013000</IBAN></Id></CdtrAcct>
+        <RmtInf><Ustrd>Invoice 1001</Ustrd></RmtInf>
+      </CdtTrfTxInf>
+    </PmtInf>
+  </CstmrCdtTrfInitn>
+</Document>

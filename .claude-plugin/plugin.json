@@ -1,0 +1,32 @@
+{
+  "name": "treasuryease",
+  "displayName": "TreasuryEase",
+  "version": "0.2.1",
+  "description": "Review bank fees, signatories, payment files, FX rates and KYC packs with checks built for corporate treasury teams.",
+  "author": {
+    "name": "TreasuryEase",
+    "email": "contact@treasuryease.com",
+    "url": "https://treasuryease.com"
+  },
+  "homepage": "https://treasuryease.com",
+  "repository": "https://github.com/treasuryease/treasuryease-claude-plugin",
+  "icon": "./assets/icon.png",
+  "supportUrl": "https://treasuryease.com/contact/",
+  "privacyPolicyUrl": "https://treasuryease.com/privacy-policy/",
+  "termsOfServiceUrl": "https://treasuryease.com/terms-and-conditions/",
+  "license": "MIT",
+  "keywords": [
+    "treasury",
+    "corporate-treasury",
+    "bank-fees",
+    "mt940",
+    "camt.053",
+    "camt.086",
+    "pain.001",
+    "iso-20022",
+    "bank-mandates",
+    "kyc",
+    "fx-rates",
+    "ecb"
+  ]
+}

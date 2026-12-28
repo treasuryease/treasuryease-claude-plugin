@@ -1,0 +1,16 @@
+{
+  "name": "treasuryease",
+  "description": "Treasury checks for corporate treasury teams, by TreasuryEase.",
+  "owner": {
+    "name": "TreasuryEase",
+    "email": "contact@treasuryease.com"
+  },
+  "plugins": [
+    {
+      "name": "treasuryease",
+      "source": "./",
+      "description": "Review bank fees, signatories, payment files, FX rates and KYC packs with checks built for corporate treasury teams.",
+      "category": "finance"
+    }
+  ]
+}
